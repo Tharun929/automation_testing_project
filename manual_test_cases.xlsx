@@ -1,0 +1,5 @@
+Test Case ID	Scenario	                    Steps	                                                                      Expected Result	
+TC01	       Login with valid credentials	    <1. Open browser 2. Enter username 3. Enter password 4. Click login	>         Login successful, redirected to secure area		
+TC02	       Login with invalid username	    < 1. Open browser 2. Enter wrong username 3. Enter password 4. Click login>  Error message: "Your username is invalid!"		
+TC03	       Login with invalid password	    <1. Open browser 2. Enter username 3. Enter wrong password 4. Click login>	  Error message: "Your password is invalid!"		
+TC04	       Leave username & password empty	<1. Open browser 2. Leave fields blank 3. Click login>	                      Validation error / cannot submit

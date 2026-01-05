@@ -1,0 +1,4 @@
+Defect ID	Description	                                    Steps to Reproduce	                    Severity	Status
+DEF01	   Login fails with correct credentials	            TC01: Enter valid username & password	High	    Open
+DEF02	   Error message not displayed for wrong username	TC02: Enter invalid username	        Medium	    Open
+DEF03	   Error message not displayed for wrong password	TC03: Enter invalid password	        Medium	    Open
